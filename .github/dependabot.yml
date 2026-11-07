@@ -1,0 +1,22 @@
+version: 2
+updates:
+  # Major updates one by one, the others together, per ecosystem
+  - package-ecosystem: cargo
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      cargo:
+        update-types:
+          - minor
+          - patch
+  # Also regenerates .github/workflows/actions.lock
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      github-actions:
+        update-types:
+          - minor
+          - patch
