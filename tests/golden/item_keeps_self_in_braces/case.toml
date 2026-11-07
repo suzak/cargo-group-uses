@@ -1,0 +1,6 @@
+# rustfmt's item granularity writes `std::io::{self}`
+groups = [
+    { match = ["crate", "workspace"], granularity = "crate" },
+    { match = ["std"], granularity = "item" },
+    { match = ["external"], granularity = "crate" },
+]

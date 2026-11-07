@@ -1,0 +1,10 @@
+# The project the cases are in, and the groups they are checked with unless their `case.toml` says otherwise:
+# the workspace's code merged per crate, `std` one declaration per module, then other crates merged per crate
+workspace = ["acme_core", "acme_model"]
+external = ["chrono", "serde", "axum", "other"]
+own = []
+groups = [
+    { match = ["crate", "workspace"], granularity = "crate" },
+    { match = ["std"], granularity = "module" },
+    { match = ["external"], granularity = "crate" },
+]

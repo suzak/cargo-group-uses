@@ -1,0 +1,1 @@
+# rustfmt's module granularity keeps `use core;` and `use std;` apart

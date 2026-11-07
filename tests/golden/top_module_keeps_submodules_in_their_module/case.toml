@@ -1,0 +1,1 @@
+groups = [{ match = ["std"], granularity = "top-module" }]

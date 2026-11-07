@@ -1,0 +1,4 @@
+2: `std::collections` is split across declarations (also on line 1); merge them into one
+3: this declaration imports from more than one top-level module; write one declaration each
+4: `std::fmt` is split across declarations (also on line 3); merge them into one
+6: `std::sync` is split across declarations (also on line 5); merge them into one

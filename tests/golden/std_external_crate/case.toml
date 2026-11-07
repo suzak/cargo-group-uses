@@ -1,0 +1,6 @@
+# rustfmt's StdExternalCrate, the default: the workspace's crates are external
+groups = [
+    { match = ["std"] },
+    { match = ["external"] },
+    { match = ["crate"] },
+]

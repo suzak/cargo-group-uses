@@ -1,0 +1,2 @@
+# `a::{self}` imports the module only, `a` a function or a macro named `a` too: neither becomes the other,
+# as in rustfmt (`chrono::naive` and `chrono::naive::NaiveDate` are `chrono::{naive, naive::NaiveDate}`)

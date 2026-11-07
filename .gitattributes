@@ -1,0 +1,2 @@
+# The golden cases are compared byte for byte (a byte order mark, \r\n)
+tests/golden/** -text

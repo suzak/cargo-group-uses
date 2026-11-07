@@ -1,0 +1,1 @@
+2: the group is split across declarations (also on line 1); merge them into one

@@ -1,0 +1,6 @@
+groups = [
+    { match = ["core", "alloc"] },
+    { match = ["std"] },
+    { match = ["external"] },
+    { match = ["crate"] },
+]

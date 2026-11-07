@@ -1,0 +1,7 @@
+# A test or a binary of `acme_core` uses the library as its own crate, not as another workspace crate
+own = ["acme_core"]
+groups = [
+    { match = ["crate"] },
+    { match = ["std"] },
+    { match = ["external", "workspace"] },
+]

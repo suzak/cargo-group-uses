@@ -1,0 +1,2 @@
+2: a block mixes groups ([crate, workspace], [std]); separate them with a blank line
+2: not rewritten: a comment at the top of the file is right above the declarations

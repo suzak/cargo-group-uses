@@ -1,0 +1,1 @@
+2: `crate` is split across declarations (also on line 1); merge them into one

@@ -1,0 +1,6 @@
+# `//!` documents the module, not the first declaration, which is merged
+groups = [
+    { match = ["crate", "workspace"], granularity = "crate" },
+    { match = ["std"], granularity = "crate" },
+    { match = ["external"], granularity = "crate" },
+]
