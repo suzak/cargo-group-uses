@@ -1,0 +1,5 @@
+[workspace]
+# A binary has no library API to check
+semver_check = false
+# The release workflow attaches the binaries and then publishes the release
+git_release_draft = true
