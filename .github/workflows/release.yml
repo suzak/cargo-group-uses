@@ -52,8 +52,6 @@ jobs:
           command: release
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          # Only for the first publish: trusted publishing cannot publish a new crate
-          CARGO_REGISTRY_TOKEN: ${{ secrets.CARGO_REGISTRY_TOKEN }}
 
   build:
     needs: release
