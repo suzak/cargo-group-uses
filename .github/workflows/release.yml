@@ -25,7 +25,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 0
-      - uses: release-plz/action@v0.5.148
+      - uses: release-plz/action@v0.5.149
         with:
           command: release-pr
         env:
@@ -47,7 +47,7 @@ jobs:
         with:
           fetch-depth: 0
       - id: release-plz
-        uses: release-plz/action@v0.5.148
+        uses: release-plz/action@v0.5.149
         with:
           command: release
         env:
